@@ -1,0 +1,90 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all 0.5s ease; /* Faz as cores mudarem suavemente */
+}
+
+/* Estilo do Menu */
+header {
+    background-color: #2c3e50; /* Azul escuro para o menu */
+    color: white;
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+/* Estilo dos Slides (Seções) */
+.slide {
+    min-height: 100vh; /* Cada slide ocupa a tela inteira */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+h1 { font-size: 3rem; margin-bottom: 20px; }
+h2 { font-size: 2rem; margin-bottom: 15px; }
+p { font-size: 1.2rem; max-width: 800px; }
+ul { text-align: left; margin-top: 20px; }
+
+/* TEMAS (A mágica das cores) */
+
+/* Tema Marrom (Terra/Atual) */
+.theme-earth {
+    background-color: #5d4037;
+    color: #fff;
+}
+
+/* Tema Verde (Futuro Sustentável) */
+.theme-green {
+    background-color: #2e7d32;
+    color: #e8f5e9;
+}
+
+/* Botão de Transformação */
+#transform-btn {
+    padding: 10px 20px;
+    background-color: #008cba; /* Azul */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#transform-btn:hover {
+    background-color: #005f7a;
+}
+
+/* Responsividade para Celulares */
+@media (max-width: 768px) {
+    .nav-links { display: none; } /* Esconde links no mobile para simplificar */
+    h1 { font-size: 2rem; }
+}
